@@ -70,12 +70,17 @@ export default function CategorySection() {
       <div className="my-14 relative">
    
         <Header title="Categories"/>
-        <button className="category-next absolute right-8 top-1/2 transform -translate-y-1/2 z-10 cursor-pointer">
-          <IoIosArrowForward size={30}  className=" hover:text-gray-700"/>
+
+        {/* Navigation Buttons */}
+        <button className="category-next absolute right-1 top-1/2 transform -translate-y-1/2 z-10 cursor-pointer
+          p-1.5 rounded-full transition-all duration-300 hover:bg-[#69a454] hover:text-white hover:shadow-md">
+          <IoIosArrowForward size={30}/>
         </button>
-        <button className="category-prev absolute left-8 top-1/2 transform -translate-y-1/2 z-10 cursor-pointer">
-          <IoIosArrowBack size={30}  className=" hover:text-gray-700"/>
+        <button className="category-prev absolute left-1 top-1/2 transform -translate-y-1/2 z-10 cursor-pointer
+          p-1.5 rounded-full transition-all duration-300 hover:bg-[#69a454] hover:text-white hover:shadow-md">
+          <IoIosArrowBack size={30}/>
         </button>
+
         <Swiper
           spaceBetween={20}
           slidesPerView={4}
