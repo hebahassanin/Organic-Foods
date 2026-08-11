@@ -1,26 +1,37 @@
-import Navbar from "./components/Navbar"
-import BestSellingProducts from "./sections/BestSellingProducts"
-import CategorySection from "./sections/CategorySection"
-import HeroSection from "./sections/HeroSection"
+
 import "./App.css";
-import FeaturedProductes from "./sections/FeaturedProductes";
-import PopularProductsSection from "./sections/PopularProductsSection";
-import OffersSection from "./sections/OffersSection";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import MasterLayout from "./layouts/MasterLayout";
+import NotFound from "./components/NotFound";
+import Home from "./pages/Home";
+import Products from "./pages/Products";
+import Categories from "./pages/Categories";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
 
 function App() {
+  const routes = createBrowserRouter([
+    {
+      path:"/",
+      element:<MasterLayout/>,
+      errorElement:<NotFound/>,
+      children:[
+        {index:true, element:<Home/>},
+        {path:"home", element:<Home/>},
+        {path:"products", element:<Products/>},
+        {path:"categories", element:<Categories/>},
+        {path:"about", element:<About/>},
+        {path:"contact", element:<Contact/>}
+
+      ]
+    }
+  ])
 
   return (
     <>
+    <RouterProvider router={routes}></RouterProvider>
     
-    <Navbar/>
-    <HeroSection/>
-    <div className="container mx-auto px-10">
-      <CategorySection/>
-      <BestSellingProducts/>
-      <OffersSection/>
-      <FeaturedProductes/>
-      <PopularProductsSection/>
-      </div>
+    
     </>
   )
 }
