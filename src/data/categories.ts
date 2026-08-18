@@ -1,19 +1,19 @@
 
-import category1 from "../assets/images/categoryImg/vegetables.png";
-import category2 from "../assets/images/categoryImg/fruites.jpeg";
-import category3 from "../assets/images/categoryImg/herbs.jpg";
+import category1 from "../assets/images/categoryImg/vegetables.jpeg";
+import category2 from "../assets/images/categoryImg/fruits.jpeg";
+import category3 from "../assets/images/categoryImg/herbs.jpeg";
 import category4 from "../assets/images/categoryImg/Dairy.jpeg";
 import category5 from "../assets/images/categoryImg/grains.jpeg";
 import category6 from "../assets/images/categoryImg/nuts.jpeg";
 import category7 from "../assets/images/categoryImg/fresh-juice.jpeg";
-import category8 from "../assets/images/categoryImg/fruites.jpeg";
+import category8 from "../assets/images/categoryImg/others.jpeg";
 
 export const categories = [
       {
         id:1,
         image: category1,
         title: "Vegetables",
-        slug: "vegetables"
+        slug: "vegetables",
       },
       {
         id:2,
