@@ -1,26 +1,32 @@
-import heroImg from '../../assets/images/hero.jpg'
+import { useNavigate } from 'react-router-dom'
+import heroImg from '../../assets/images/heroImage.png'
 
 export default function HeroSection() {
+  const navigate = useNavigate();
   return (
     <>    
-      <section className="pt-40 pb-10  pl-20  h-auto bg-cover bg[position:center_bottom] bg-no-repeat" 
+      <section className="pt-40 pb-10  px-5 md:pl-20 min-h-[500px] md:min-h-[600px]
+       bg-cover bg-center bg-no-repeat" 
         style={{backgroundImage: `url(${heroImg})`}}>
-        <h2 className="text-7xl leading-[1.2]">
+          
+        <div className="inline-flex items-center gap-2 bg-[#e8f3e3] text-[#69a454] px-4 py-2 rounded-full mb-6">
+          <span className="w-2 h-2 bg-[#69a454] rounded-full"></span>
+          <span className="text-sm font-semibold tracking-wide uppercase">
+            100% Natural & Organic
+          </span>
+        </div>
+
+        <h2 className="text-4xl md:text-6xl leading-[1.2]">
           <span className='text-[#69a454] font-bold '>Organic </span> 
           <span className='text-black/90'>Foods</span> 
           <br/> 
-          <span className='text-black/90'>at your </span>
-          <br/>
-          <span className='font-bold text-black/90'>Doorsteps</span> 
+          <span className='text-black/90'>at your Doorsteps</span>
         </h2>
         <div className='flex gap-3 mt-10 '>
-          <button className="bg-[#69a454] uppercase text-xl text-white px-6 py-3 
-            rounded-full cursor-pointer  hover:bg-green-700 transition duration-300">
+          <button className="bg-green-700 uppercase text-xl text-white px-6 py-3 
+            rounded-full cursor-pointer  hover:bg-green-800 transition duration-300"
+            onClick={()=>navigate('/products')}>
             Start shopping
-          </button>
-          <button className="bg-[#232020] uppercase text-xl text-white px-6 py-3 
-            rounded-full cursor-pointer  hover:bg-[#393737] transition duration-300">
-            join now
           </button>
         </div>
         
